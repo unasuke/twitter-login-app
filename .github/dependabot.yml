@@ -8,24 +8,16 @@ updates:
   - package-ecosystem: "bundler" # See documentation for possible values
     directory: "/" # Location of package manifests
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     groups:
-      rails:
+      bundler:
         patterns:
-          - "rails"
-          - "railties"
-          - "actioncable"
-          - "actionmailbox"
-          - "actionmailer"
-          - "actionpack"
-          - "actiontext"
-          - "actionview"
-          - "activejob"
-          - "activemodel"
-          - "activerecord"
-          - "activestorage"
-          - "activesupport"
+          - "*"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "daily"
+      interval: "monthly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
